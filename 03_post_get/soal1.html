@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Soal 1 - Hitung Saldo Akhir</title>
+</head>
+<body>
+    <h2>Hitung Saldo Akhir Nasabah</h2>
+    <p>Masukkan data berdasarkan studi kasus:</p>
+
+    <form method="post" action="soal1_proses.php">
+        <table border="0">
+            <tr>
+                <td>Saldo Awal (Rp):</td>
+                <td><input type="text" name="saldo_awal"></td>
+            </tr>
+            <tr>
+                <td>Bunga per Bulan (%):</td>
+                <td><input type="text" name="bunga"></td>
+            </tr>
+            <tr>
+                <td>Lama Bulan:</td>
+                <td><input type="text" name="bulan"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>
+                    <input type="submit" name="submit" value="Hitung Saldo Akhir">
+                    <input type="reset" name="reset" value="Reset"> 
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
